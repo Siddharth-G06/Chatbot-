@@ -1,0 +1,10 @@
+
+openai-whisper
+torch
+sounddevice
+numpy
+scipy
+gTTS
+pygame
+SpeechRecognition
+keyboard
