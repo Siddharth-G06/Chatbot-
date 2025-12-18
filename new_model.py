@@ -46,7 +46,7 @@ TAMIL_RE = re.compile(r"[\u0B80-\u0BFF]")
 #OPENAI_API_KEY = os.getenv("OPENAI_API_KEY",)
 #f not OPENAI_API_KEY:
 #    print("Warning: OPENAI_API_KEY not found in environment. OpenAI fallback answers will fail if invoked.")
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY", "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"))
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY", "YOUR API KEY"))
 
 """if OpenAI is not None and OPENAI_API_KEY:
     try:
@@ -836,4 +836,5 @@ Examples:
     pygame.quit()
 
 if __name__ == "__main__":
+
     main()
